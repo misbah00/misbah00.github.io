@@ -12,49 +12,70 @@
   <meta property="og:title" content="Muhammad Misbah Aulawy — Programmer, IoT &amp; Infrastruktur Sistem">
   <meta property="og:description" content="Programmer dengan pengalaman IoT, administrasi server Linux, dan pengolahan data.">
   <meta property="og:locale" content="id_ID">
+  <script>
+    (function () {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      function apply() { document.documentElement.dataset.bsTheme = mq.matches ? 'dark' : 'light'; }
+      apply();
+      if (mq.addEventListener) mq.addEventListener('change', apply);
+      else if (mq.addListener) mq.addListener(apply);
+    })();
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><text x='16' y='22' font-family='system-ui,sans-serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'>M</text></svg>">
 </head>
 <body>
   <a class="skip" href="#main">Lewati ke konten</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top">Muhammad Misbah Aulawy</a>
-      <nav aria-label="Navigasi utama">
-        <a href="#work">Proyek</a>
-        <a href="#skills">Keahlian</a>
-        <a href="#experience">Pengalaman</a>
-        <a href="#contact">Kontak</a>
+  <header class="site-header sticky-top">
+    <div class="container">
+      <nav class="navbar navbar-expand-md" aria-label="Navigasi utama">
+        <a class="brand navbar-brand" href="#top">Muhammad Misbah Aulawy</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Buka navigasi">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#work">Proyek</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Keahlian</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Pengalaman</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+          </ul>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Programmer · IoT &amp; Infrastruktur Sistem</p>
-          <h1>Muhammad Misbah Aulawy</h1>
-          <p class="lede">
-            Saya mengintegrasikan perangkat keras dan perangkat lunak — memprogram
-            mikrokontroler untuk IoT, mengelola server Linux, dan menulis skrip Python
-            untuk pengolahan data. Terbiasa belajar mandiri dan menangani masalah teknis
-            dari awal hingga selesai.
-          </p>
-          <div class="actions">
-            <a class="btn btn-primary" href="cv.pdf">Unduh CV (PDF)</a>
-            <a class="btn" href="https://github.com/misbah00" rel="me">GitHub</a>
-            <a class="btn" href="mailto:muhammadmisbah21@gmail.com">Email</a>
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-md-8">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Programmer · IoT &amp; Infrastruktur Sistem</p>
+            <h1>Muhammad Misbah Aulawy</h1>
+            <p class="lede">
+              Saya mengintegrasikan perangkat keras dan perangkat lunak — memprogram
+              mikrokontroler untuk IoT, mengelola server Linux, dan menulis skrip Python
+              untuk pengolahan data. Terbiasa belajar mandiri dan menangani masalah teknis
+              dari awal hingga selesai.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="cv.pdf">Unduh CV (PDF)</a>
+              <a class="btn btn-ghost" href="https://github.com/misbah00" rel="me">GitHub</a>
+              <a class="btn btn-ghost" href="mailto:muhammadmisbah21@gmail.com">Email</a>
+            </div>
+            <p class="meta">
+              <span>Surakarta, Jawa Tengah</span>
+              <span>Terbuka untuk peran IoT, infrastruktur, dan backend</span>
+            </p>
           </div>
-          <p class="meta">
-            <span>Surakarta, Jawa Tengah</span>
-            <span>Terbuka untuk peran IoT, infrastruktur, dan backend</span>
-          </p>
-        </div>
-        <div class="hero-figure">
-          <img class="hero-photo" src="photo.jpg" width="480" height="480"
-               alt="Foto Muhammad Misbah Aulawy" loading="eager" decoding="async">
+          <div class="col-12 col-md-4 hero-figure">
+            <img class="hero-photo" src="photo.jpg" width="480" height="480"
+                 alt="Foto Muhammad Misbah Aulawy" loading="eager" decoding="async">
+          </div>
         </div>
       </div>
     </section>
@@ -65,59 +86,84 @@
           <h2><span class="section-num" aria-hidden="true">01</span>Proyek &amp; pelatihan teknis</h2>
           <p class="section-sub">Proyek pribadi dan pelatihan berbasis kompetensi.</p>
         </header>
-        <div class="cards">
-          <article class="card">
-            <h3>Hydroponic Automation System</h3>
-            <p class="card-meta">PBL Smart Sector · 2025</p>
-            <p class="card-body">
-              Proyek pelatihan berbasis kompetensi: otomasi hidroponik dengan ESP32 dan
-              Arduino Uno, mencakup pembacaan sensor dan kendali aktuator.
-            </p>
-            <ul class="tags">
-              <li>ESP32</li><li>Arduino Uno</li><li>IoT</li>
-            </ul>
-          </article>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Hydroponic Automation System</h3>
+                <p class="card-meta">PBL Smart Sector · 2025</p>
+                <p class="card-body-text">
+                  Proyek pelatihan berbasis kompetensi: otomasi hidroponik dengan ESP32 dan
+                  Arduino Uno, mencakup pembacaan sensor dan kendali aktuator.
+                </p>
+                <ul class="tags">
+                  <li><span class="badge">ESP32</span></li>
+                  <li><span class="badge">Arduino Uno</span></li>
+                  <li><span class="badge">IoT</span></li>
+                </ul>
+              </div>
+            </article>
+          </div>
 
-          <article class="card">
-            <h3>Nero</h3>
-            <p class="card-meta">Proyek pribadi · TypeScript monorepo</p>
-            <p class="card-body">
-              Asisten AI dan coding agent dengan approval gate per profile. Menyediakan
-              CLI, TUI, dan build desktop Windows; setiap aksi shell dan MCP
-              diklasifikasikan risikonya sebelum dijalankan.
-            </p>
-            <ul class="tags">
-              <li>TypeScript</li><li>Node.js</li><li>Electron</li><li>SQLite</li>
-            </ul>
-            <a class="card-link" href="https://github.com/misbah00/Nero">github.com/misbah00/Nero<span class="arrow" aria-hidden="true">↗</span></a>
-          </article>
+          <div class="col">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Nero</h3>
+                <p class="card-meta">Proyek pribadi · TypeScript monorepo</p>
+                <p class="card-body-text">
+                  Asisten AI dan coding agent dengan approval gate per profile. Menyediakan
+                  CLI, TUI, dan build desktop Windows; setiap aksi shell dan MCP
+                  diklasifikasikan risikonya sebelum dijalankan.
+                </p>
+                <ul class="tags">
+                  <li><span class="badge">TypeScript</span></li>
+                  <li><span class="badge">Node.js</span></li>
+                  <li><span class="badge">Electron</span></li>
+                  <li><span class="badge">SQLite</span></li>
+                </ul>
+                <a class="card-link mt-auto" href="https://github.com/misbah00/Nero">github.com/misbah00/Nero<span class="arrow" aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
 
-          <article class="card">
-            <h3>Simulasi Rotary Dryer</h3>
-            <p class="card-meta">Proyek pribadi · Python / Streamlit</p>
-            <p class="card-body">
-              Aplikasi web interaktif untuk memodelkan profil suhu, kelembaban, dan kadar
-              air di sepanjang rotary dryer co-current. Integrasi numerik 1D (Euler)
-              dengan batas termodinamika nyata — pinch point, wet-bulb limit, boiling
-              point cap, dan tekanan uap jenuh Antoine — plus histori SQLite, grafik
-              Matplotlib, dan ekspor CSV.
-            </p>
-            <ul class="tags">
-              <li>Python</li><li>Streamlit</li><li>Matplotlib</li><li>SQLite</li>
-            </ul>
-            <a class="card-link" href="https://github.com/misbah00/rotary_dryer_simulasi">github.com/misbah00/rotary_dryer_simulasi<span class="arrow" aria-hidden="true">↗</span></a>
-          </article>
+          <div class="col">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Simulasi Rotary Dryer</h3>
+                <p class="card-meta">Proyek pribadi · Python / Streamlit</p>
+                <p class="card-body-text">
+                  Aplikasi web interaktif untuk memodelkan profil suhu, kelembaban, dan kadar
+                  air di sepanjang rotary dryer co-current. Integrasi numerik 1D (Euler)
+                  dengan batas termodinamika nyata — pinch point, wet-bulb limit, boiling
+                  point cap, dan tekanan uap jenuh Antoine — plus histori SQLite, grafik
+                  Matplotlib, dan ekspor CSV.
+                </p>
+                <ul class="tags">
+                  <li><span class="badge">Python</span></li>
+                  <li><span class="badge">Streamlit</span></li>
+                  <li><span class="badge">Matplotlib</span></li>
+                  <li><span class="badge">SQLite</span></li>
+                </ul>
+                <a class="card-link mt-auto" href="https://github.com/misbah00/rotary_dryer_simulasi">github.com/misbah00/rotary_dryer_simulasi<span class="arrow" aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
 
-          <article class="card">
-            <h3>Website branding WordPress</h3>
-            <p class="card-meta">Magang · Sablon Plastik Suket Kolonjono · 2022</p>
-            <p class="card-body">
-              Membangun website berbasis WordPress untuk kebutuhan branding usaha.
-            </p>
-            <ul class="tags">
-              <li>WordPress</li><li>PHP</li>
-            </ul>
-          </article>
+          <div class="col">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Website branding WordPress</h3>
+                <p class="card-meta">Magang · Sablon Plastik Suket Kolonjono · 2022</p>
+                <p class="card-body-text">
+                  Membangun website berbasis WordPress untuk kebutuhan branding usaha.
+                </p>
+                <ul class="tags">
+                  <li><span class="badge">WordPress</span></li>
+                  <li><span class="badge">PHP</span></li>
+                </ul>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -127,33 +173,39 @@
         <header class="section-head">
           <h2><span class="section-num" aria-hidden="true">02</span>Keahlian</h2>
         </header>
-        <div class="skills">
-          <div class="skill-group">
-            <h3>Infrastruktur &amp; DevOps</h3>
-            <ul>
-              <li>Kubernetes (K3s)</li>
-              <li>Docker</li>
-              <li>Administrasi Linux (Arch Linux, Armbian)</li>
-              <li>Jaringan &amp; troubleshooting</li>
-            </ul>
+        <div class="row row-cols-1 row-cols-md-3 g-3">
+          <div class="col">
+            <div class="skill-group h-100">
+              <h3>Infrastruktur &amp; DevOps</h3>
+              <ul>
+                <li>Kubernetes (K3s)</li>
+                <li>Docker</li>
+                <li>Administrasi Linux (Arch Linux, Armbian)</li>
+                <li>Jaringan &amp; troubleshooting</li>
+              </ul>
+            </div>
           </div>
-          <div class="skill-group">
-            <h3>IoT &amp; Perangkat Keras</h3>
-            <ul>
-              <li>ESP32, RP2040</li>
-              <li>Arduino Uno</li>
-              <li>Desain sirkuit</li>
-              <li>Modbus, I2C</li>
-            </ul>
+          <div class="col">
+            <div class="skill-group h-100">
+              <h3>IoT &amp; Perangkat Keras</h3>
+              <ul>
+                <li>ESP32, RP2040</li>
+                <li>Arduino Uno</li>
+                <li>Desain sirkuit</li>
+                <li>Modbus, I2C</li>
+              </ul>
+            </div>
           </div>
-          <div class="skill-group">
-            <h3>Pemrograman &amp; Data</h3>
-            <ul>
-              <li>Python, Matplotlib</li>
-              <li>Node.js, TypeScript</li>
-              <li>Simulasi termodinamika</li>
-              <li>WordPress</li>
-            </ul>
+          <div class="col">
+            <div class="skill-group h-100">
+              <h3>Pemrograman &amp; Data</h3>
+              <ul>
+                <li>Python, Matplotlib</li>
+                <li>Node.js, TypeScript</li>
+                <li>Simulasi termodinamika</li>
+                <li>WordPress</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -239,8 +291,8 @@
           </header>
           <div class="actions">
             <a class="btn btn-primary" href="mailto:muhammadmisbah21@gmail.com">muhammadmisbah21@gmail.com</a>
-            <a class="btn" href="tel:+62895401654268">+62 895-4016-54268</a>
-            <a class="btn" href="https://github.com/misbah00" rel="me">github.com/misbah00</a>
+            <a class="btn btn-ghost" href="tel:+62895401654268">+62 895-4016-54268</a>
+            <a class="btn btn-ghost" href="https://github.com/misbah00" rel="me">github.com/misbah00</a>
           </div>
         </div>
       </div>
@@ -253,5 +305,8 @@
       <a class="footer-top" href="#top">Kembali ke atas<span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
 </body>
 </html>
