@@ -11,9 +11,20 @@
     font: 10.2pt/1.38 "DejaVu Sans", Arial, Helvetica, sans-serif;
     color: #111;
   }
+  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 4mm; }
+  .cv-head-text { flex: 1; min-width: 0; }
+  .cv-photo {
+    width: 26mm;
+    height: 26mm;
+    object-fit: cover;
+    border-radius: 2mm;
+    border: 1px solid #bbb;
+    flex: none;
+    display: block;
+  }
   h1 { margin: 0 0 2mm; font-size: 19pt; letter-spacing: -0.01em; }
   .role { margin: 0 0 2mm; font-size: 11pt; color: #333; }
-  .contact { margin: 0 0 4mm; font-size: 9.5pt; color: #333; }
+  .contact { margin: 0; font-size: 9.5pt; color: #333; }
   h2 {
     margin: 3.6mm 0 1.6mm;
     font-size: 10.5pt;
@@ -35,9 +46,14 @@
 </style>
 </head>
 <body>
-  <h1>MUHAMMAD MISBAH AULAWY</h1>
-  <p class="role">Programmer | IoT dan Infrastruktur Sistem</p>
-  <p class="contact">+62 895-4016-54268 | Email: muhammadmisbah21@gmail.com | GitHub: misbah00</p>
+  <header class="cv-head">
+    <div class="cv-head-text">
+      <h1>MUHAMMAD MISBAH AULAWY</h1>
+      <p class="role">Programmer | IoT dan Infrastruktur Sistem</p>
+      <p class="contact">+62 895-4016-54268 | Email: muhammadmisbah21@gmail.com | GitHub: misbah00</p>
+    </div>
+    <img class="cv-photo" src="photo.jpg" alt="Foto Muhammad Misbah Aulawy">
+  </header>
 
   <h2>Profil Profesional</h2>
   <p>Programmer dengan pengalaman mengintegrasikan perangkat keras dan perangkat lunak. Memiliki pengalaman merakit dan memprogram mikrokontroler untuk IoT, mengelola server Linux, serta membuat skrip Python untuk pengolahan data. Terbiasa belajar mandiri dan menangani masalah teknis dari awal hingga selesai.</p>
