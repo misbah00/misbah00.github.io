@@ -2,7 +2,8 @@
 
 Portofolio pribadi Muhammad Misbah Aulawy — HTML + CSS polos, di-hosting di GitHub Pages.
 
-- `index.html` — halaman utama
+- `index.html` — halaman utama (Bahasa Indonesia)
+- `en/index.html` — halaman utama (Bahasa Inggris)
 - `styles.css` — gaya (light/dark otomatis lewat `prefers-color-scheme`)
 - `photo.jpg` — foto profil (480×480, dipotong persegi dari foto asli)
 - `cv.pdf` — CV Bahasa Indonesia untuk diunduh (dibuat dari `cv.html`)

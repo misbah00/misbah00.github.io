@@ -203,6 +203,14 @@ a:focus-visible {
 .site-header .navbar-nav .nav-link { width: 100%; }
 .site-header .navbar-collapse .navbar-nav { padding-block: 4px; }
 
+/* Language switcher */
+.lang-switch {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent) !important;
+}
+.lang-switch:hover { color: var(--accent-hover) !important; }
+
 /* Hero */
 .hero {
   position: relative;
