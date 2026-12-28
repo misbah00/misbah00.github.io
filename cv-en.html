@@ -8,10 +8,10 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font: 10pt/1.32 "DejaVu Sans", Arial, Helvetica, sans-serif;
+    font: 9.8pt/1.3 "DejaVu Sans", Arial, Helvetica, sans-serif;
     color: #111;
   }
-  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 4mm; }
+  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 3mm; }
   .cv-head-text { flex: 1; min-width: 0; }
   .cv-photo {
     width: 26mm;
@@ -26,7 +26,7 @@
   .role { margin: 0 0 2mm; font-size: 11pt; color: #333; }
   .contact { margin: 0; font-size: 9.5pt; color: #333; }
   h2 {
-    margin: 2.8mm 0 1.4mm;
+    margin: 2.4mm 0 1.2mm;
     font-size: 10.5pt;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -34,13 +34,13 @@
     padding-bottom: 1mm;
   }
   p { margin: 0 0 1.5mm; }
-  .job { margin-bottom: 1.8mm; }
+  .job { margin-bottom: 1.6mm; }
   .job-head { display: flex; justify-content: space-between; gap: 6mm; }
   .job-title { font-weight: 700; }
   .job-date { white-space: nowrap; color: #333; }
   ul { margin: 0.8mm 0 0; padding-left: 5mm; }
   li { margin-bottom: 0.5mm; }
-  .skill { margin-bottom: 1.2mm; }
+  .skill { margin-bottom: 1mm; }
   .skill b { font-weight: 700; }
   hr { border: 0; border-top: 1px solid #ccc; margin: 4mm 0; }
 </style>
@@ -125,9 +125,9 @@
   </div>
 
   <h2>Skills</h2>
-  <p class="skill"><b>Infrastructure &amp; DevOps:</b> Kubernetes (K3s), Docker, Linux administration (Arch Linux, Armbian)</p>
-  <p class="skill"><b>IoT &amp; Hardware:</b> ESP32, RP2040, circuit design, Modbus, I2C</p>
-  <p class="skill"><b>Programming &amp; Data:</b> Python, Matplotlib, Node.js, TypeScript, thermodynamic simulation</p>
-  <p class="skill"><b>Web:</b> WordPress, PHP, HTML, CSS</p>
+  <p class="skill"><b>Homelab &amp; Cloud:</b> K3s + OpenMPI cluster on 6 set-top boxes (12V, Armbian) for my thesis, AWS EC2 server, Cloudflare Tunnels, Docker, Linux administration (Arch Linux, Armbian)</p>
+  <p class="skill"><b>AI &amp; Automation:</b> OpenClaw, Hermes Agent, and 9Router integration (external API gateway), n8n workflow + Bitget API for automated futures trading</p>
+  <p class="skill"><b>Hardware &amp; DIY:</b> interfacing a Raspberry Pi Pico with a ThinkPad touchpad, casing and audio modifications, ESP32/Arduino/RP2040 (automated hydroponics), circuit design, Modbus, I2C, cyberdeck project (in progress)</p>
+  <p class="skill"><b>Software &amp; Systems:</b> e-report web app (React), Python simulation (rotary dryer), Node.js, TypeScript, PHP, WordPress, HTML, CSS, Arch Linux + Hyprland, pentesting and reverse engineering practice (nmap, Metasploit, Ghidra)</p>
 </body>
 </html>

@@ -8,10 +8,10 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font: 10pt/1.32 "DejaVu Sans", Arial, Helvetica, sans-serif;
+    font: 9.8pt/1.3 "DejaVu Sans", Arial, Helvetica, sans-serif;
     color: #111;
   }
-  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 4mm; }
+  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 3mm; }
   .cv-head-text { flex: 1; min-width: 0; }
   .cv-photo {
     width: 26mm;
@@ -26,7 +26,7 @@
   .role { margin: 0 0 2mm; font-size: 11pt; color: #333; }
   .contact { margin: 0; font-size: 9.5pt; color: #333; }
   h2 {
-    margin: 2.8mm 0 1.4mm;
+    margin: 2.4mm 0 1.2mm;
     font-size: 10.5pt;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -34,13 +34,13 @@
     padding-bottom: 1mm;
   }
   p { margin: 0 0 1.5mm; }
-  .job { margin-bottom: 1.8mm; }
+  .job { margin-bottom: 1.6mm; }
   .job-head { display: flex; justify-content: space-between; gap: 6mm; }
   .job-title { font-weight: 700; }
   .job-date { white-space: nowrap; color: #333; }
   ul { margin: 0.8mm 0 0; padding-left: 5mm; }
   li { margin-bottom: 0.5mm; }
-  .skill { margin-bottom: 1.2mm; }
+  .skill { margin-bottom: 1mm; }
   .skill b { font-weight: 700; }
   hr { border: 0; border-top: 1px solid #ccc; margin: 4mm 0; }
 </style>
@@ -125,9 +125,9 @@
   </div>
 
   <h2>Keterampilan</h2>
-  <p class="skill"><b>Infrastruktur dan DevOps:</b> Kubernetes (K3s), Docker, administrasi Linux (Arch Linux, Armbian)</p>
-  <p class="skill"><b>IoT dan Perangkat Keras:</b> ESP32, RP2040, desain sirkuit, Modbus, I2C</p>
-  <p class="skill"><b>Pemrograman dan Data:</b> Python, Matplotlib, Node.js, TypeScript, simulasi termodinamika</p>
-  <p class="skill"><b>Web:</b> WordPress, PHP, HTML, CSS</p>
+  <p class="skill"><b>Homelab dan Cloud:</b> klaster K3s + OpenMPI di atas 6 STB (12V, Armbian) untuk skripsi, server AWS EC2, Cloudflare Tunnels, Docker, administrasi Linux (Arch Linux, Armbian)</p>
+  <p class="skill"><b>AI dan Otomasi:</b> integrasi OpenClaw, Hermes Agent, dan 9Router (API gateway eksternal), workflow n8n + Bitget API untuk trading futures otomatis</p>
+  <p class="skill"><b>Hardware dan DIY:</b> interfacing Raspberry Pi Pico ke touchpad ThinkPad, modifikasi casing dan audio, ESP32/Arduino/RP2040 (hidroponik otomatis), desain sirkuit, Modbus, I2C, proyek cyberdeck (belum selesai)</p>
+  <p class="skill"><b>Software dan Sistem:</b> web e-raport (React), simulasi Python (rotary dryer), Node.js, TypeScript, PHP, WordPress, HTML, CSS, Arch Linux + Hyprland, latihan pentesting dan reverse engineering (nmap, Metasploit, Ghidra)</p>
 </body>
 </html>
