@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV — Muhammad Misbah Aulawy (English)</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 10.2pt/1.38 "DejaVu Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+  }
+  .cv-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; margin-bottom: 4mm; }
+  .cv-head-text { flex: 1; min-width: 0; }
+  .cv-photo {
+    width: 26mm;
+    height: 26mm;
+    object-fit: cover;
+    border-radius: 2mm;
+    border: 1px solid #bbb;
+    flex: none;
+    display: block;
+  }
+  h1 { margin: 0 0 2mm; font-size: 19pt; letter-spacing: -0.01em; }
+  .role { margin: 0 0 2mm; font-size: 11pt; color: #333; }
+  .contact { margin: 0; font-size: 9.5pt; color: #333; }
+  h2 {
+    margin: 3.6mm 0 1.6mm;
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid #999;
+    padding-bottom: 1mm;
+  }
+  p { margin: 0 0 1.5mm; }
+  .job { margin-bottom: 2.2mm; }
+  .job-head { display: flex; justify-content: space-between; gap: 6mm; }
+  .job-title { font-weight: 700; }
+  .job-date { white-space: nowrap; color: #333; }
+  ul { margin: 0.8mm 0 0; padding-left: 5mm; }
+  li { margin-bottom: 0.5mm; }
+  .skill { margin-bottom: 1.2mm; }
+  .skill b { font-weight: 700; }
+  hr { border: 0; border-top: 1px solid #ccc; margin: 4mm 0; }
+</style>
+</head>
+<body>
+  <header class="cv-head">
+    <div class="cv-head-text">
+      <h1>MUHAMMAD MISBAH AULAWY</h1>
+      <p class="role">Programmer | IoT and Systems Infrastructure</p>
+      <p class="contact">+62 895-4016-54268 | Email: muhammadmisbah21@gmail.com | GitHub: misbah00</p>
+    </div>
+    <img class="cv-photo" src="photo.jpg" alt="Photo of Muhammad Misbah Aulawy">
+  </header>
+
+  <h2>Professional Profile</h2>
+  <p>Programmer with experience integrating hardware and software. Hands-on with assembling and programming microcontrollers for IoT, administering Linux servers, and writing Python scripts for data processing. Comfortable learning independently and taking technical problems from start to finish.</p>
+
+  <h2>Work Experience</h2>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Honorary Teacher | SMP Nurusshobah</span><span class="job-date">2025–Present</span></div>
+    <ul>
+      <li>Taught Informatics and Social Studies.</li>
+      <li>Managed the school and boarding-school networks.</li>
+      <li>Performed network troubleshooting.</li>
+    </ul>
+  </div>
+
+  <h2>Internships &amp; Training</h2>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Competency-Based Training Participant, PBL Smart Sector | Balai Pelatihan Vokasi dan Produktivitas Surakarta</span><span class="job-date">2025</span></div>
+    <ul>
+      <li>Completed on-site training on the Hydroponic Automation System project.</li>
+      <li>Learned IoT implementation using ESP32 and Arduino Uno.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Intern | Sablon Plastik Suket Kolonjono</span><span class="job-date">2022</span></div>
+    <ul>
+      <li>Built a WordPress-based website for the company's branding needs.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Intern | SMK Ganesha Tama</span><span class="job-date">2016</span></div>
+    <ul>
+      <li>Learned game development using Construct 2.</li>
+      <li>Built a tutorial application using Construct 2.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Nero — AI assistant and coding agent</span><span class="job-date">Personal project</span></div>
+    <ul>
+      <li>TypeScript monorepo (Node.js, Electron, SQLite) with a CLI, a TUI, and a desktop build.</li>
+      <li>Per-profile approval gate: every shell and MCP action is risk-classified before it runs.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Rotary Dryer Simulation</span><span class="job-date">Personal project</span></div>
+    <ul>
+      <li>Streamlit app modelling temperature, humidity, and moisture profiles along a co-current rotary dryer.</li>
+      <li>1D numerical integration (Euler) with real thermodynamic limits, SQLite history, Matplotlib charts, CSV export.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Hydroponic Automation System</span><span class="job-date">PBL Smart Sector, 2025</span></div>
+    <ul>
+      <li>Hydroponic automation with ESP32 and Arduino Uno: sensor reading and actuator control.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="job">
+    <div class="job-head"><span class="job-title">Bachelor of Informatics | Tiga Serangkai University</span><span class="job-date">2018–2025</span></div>
+  </div>
+
+  <h2>Skills</h2>
+  <p class="skill"><b>Infrastructure &amp; DevOps:</b> Kubernetes (K3s), Docker, Linux administration (Arch Linux, Armbian)</p>
+  <p class="skill"><b>IoT &amp; Hardware:</b> ESP32, RP2040, circuit design, Modbus, I2C</p>
+  <p class="skill"><b>Programming &amp; Data:</b> Python, Matplotlib, Node.js, TypeScript, thermodynamic simulation</p>
+  <p class="skill"><b>Web:</b> WordPress, PHP, HTML, CSS</p>
+</body>
+</html>
